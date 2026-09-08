@@ -1,4 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": false
+  "cleanUrls": false,
+  "rewrites": [
+    {
+      "source": "/google1a30ff6d0bd4c0b4.html",
+      "destination": "/google1a30ff6d0bd4c0b4"
+    }
+  ]
 }
