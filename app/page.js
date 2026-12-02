@@ -1,6 +1,6 @@
 const siteUrl = "https://sumibiyakiniku-genchan-shinjuku.vercel.app";
-const storeName = "炭火焼肉 元ちゃん｜新宿歌舞伎町 韓国焼肉 食べ放題";
-const displayName = "炭火焼肉 元ちゃん";
+const storeName = "炭火焼肉 元ちゃん 新宿東口店";
+const displayName = "炭火焼肉 元ちゃん 新宿東口店";
 const romanizedName = "Sumibi Yakiniku Genchan";
 const phone = "03-6410-4866";
 const address = "東京都新宿区歌舞伎町1-6-11 新宿栄ビル1F";
@@ -51,7 +51,7 @@ const faqs = [
 ];
 
 const areasJa = [
-  "炭火焼肉 元ちゃん", "元ちゃん 新宿", "元ちゃん 歌舞伎町", "新宿", "新宿東口",
+  "炭火焼肉 元ちゃん 新宿東口店", "元ちゃん 新宿", "元ちゃん 歌舞伎町", "新宿", "新宿東口",
   "歌舞伎町", "西武新宿", "新宿三丁目", "新宿区", "新宿栄ビル", "東京都新宿",
 ];
 const intentsJa = [
@@ -78,7 +78,7 @@ const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}/#restaurant`,
-  name: storeName,
+  name: "炭火焼肉 元ちゃん 新宿東口店",
   alternateName: [displayName, "炭火焼肉 元ちゃん 新宿東口", "炭火焼肉 元ちゃん 新宿店", romanizedName],
   url: siteUrl,
   image: [`${siteUrl}/images/feature-course.jpg`, `${siteUrl}/images/interior-wide.jpg`, `${siteUrl}/images/exterior.jpg`],
@@ -136,10 +136,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="炭火焼肉 元ちゃん トップ">
-          <span className="brand-mark">元</span>
-          <span className="brand-copy"><b>{displayName}</b><small>SHINJUKU · KABUKICHO</small></span>
-        </a>
+        <a className="brand google-store-brand" href="#top" aria-label="炭火焼肉 元ちゃん トップ">{"炭火焼肉 元ちゃん 新宿東口店"}</a>
         <nav aria-label="メインナビゲーション">
           <a href="#story">元ちゃんについて</a>
           <a href="#menu">料理</a>
@@ -155,7 +152,7 @@ export default function Home() {
           <div className="hero-copy">
             <div className="hero-topline"><span>SUMIBI YAKINIKU</span><span>OPEN 24 HOURS</span></div>
             <p className="hero-kicker">新宿歌舞伎町・炭火焼肉・韓国料理</p>
-            <h1><small>炭火焼肉</small>元ちゃん<small>新宿東口 · GENCHAN</small></h1>
+            <h1 className="google-store-title">{"炭火焼肉 元ちゃん 新宿東口店"}</h1>
             <p className="hero-statement">炭火を囲む。<br />好きなだけ、心ゆくまで。</p>
             <p className="hero-lead">A4ランクの炭火焼肉と韓国料理70種超。新宿の真ん中で、朝も昼も夜も焼肉を。</p>
             <div className="hero-actions">
@@ -264,7 +261,7 @@ export default function Home() {
         <section className="info section-paper" id="info">
           <SectionTitle number="06" en="INFORMATION">ご来店の前に。</SectionTitle>
           <div className="info-grid">
-            <dl className="info-table">
+            <dl className="info-table"><div className="google-store-name-row"><dt>店名</dt><dd>{"炭火焼肉 元ちゃん 新宿東口店"}</dd></div>
               <div><dt>正式店名</dt><dd>{storeName}</dd></div>
               <div><dt>住所</dt><dd>{address}</dd></div>
               <div><dt>電話番号</dt><dd><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></dd></div>
@@ -324,7 +321,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <div className="footer-brand"><span className="brand-mark">元</span><div><b>{displayName}</b><small>{romanizedName}</small></div></div>
+        <div className="footer-brand google-store-brand">{"炭火焼肉 元ちゃん 新宿東口店"}</div>
         <div className="footer-info"><p>{address}</p><a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a></div>
         <p className="footer-copy">© {displayName}</p>
       </footer>
