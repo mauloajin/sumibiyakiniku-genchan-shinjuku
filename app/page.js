@@ -151,11 +151,11 @@ export default function Home() {
       </header>
 
       <main id="top">
-        <section className="hero">
+        <section className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="炭火焼肉 元ちゃん 新宿東口店の店舗写真" width="960" height="960" fetchPriority="high" />
           <div className="hero-copy">
             <div className="hero-topline"><span>SUMIBI YAKINIKU</span><span>OPEN 24 HOURS</span></div>
             <p className="hero-kicker">新宿歌舞伎町・炭火焼肉・韓国料理</p>
-            <h1><small>炭火焼肉</small><span>元ちゃん</span></h1>
+            <h1><small>炭火焼肉</small>元ちゃん<small>新宿東口 · GENCHAN</small></h1>
             <p className="hero-statement">炭火を囲む。<br />好きなだけ、心ゆくまで。</p>
             <p className="hero-lead">A4ランクの炭火焼肉と韓国料理70種超。新宿の真ん中で、朝も昼も夜も焼肉を。</p>
             <div className="hero-actions">
@@ -191,7 +191,7 @@ export default function Home() {
               <div className="accent-note"><b>24</b><span>HOURS<br />EVERY DAY</span></div>
             </div>
           </div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="炭火焼肉 元ちゃん 新宿東口店の提供写真" width="958" height="960" loading="lazy" /><figcaption>炭火焼肉 元ちゃん 新宿東口店</figcaption></figure>
 
         <section className="signature section-ink" id="menu">
           <SectionTitle number="02" en="YAKINIKU & KOREAN FOOD" dark>肉も、韓国料理も。<br />選ぶ楽しさまで食べ放題。</SectionTitle>
